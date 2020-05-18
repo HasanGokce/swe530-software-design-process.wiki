@@ -43,3 +43,22 @@
   - Index cards (7.5 x 15.5 cm)
   - Each card represents one screen or part of the screen
   - Often used in website development
+- 'Wizard-of-Oz' prototyping
+  - The user thinks they...
+- High-fidelity prototyping
+- Compromises in prototyping
+  - All prototypes involve compromises
+  - Two common types of compromise
+    - 'horizontal': provide a wide range of functions, but with little detail
+    - 'vertical': provide a lot of detail for only a few functions
+- Petri Nets
+- Statechart
+![](https://user-images.githubusercontent.com/25805267/82242407-751fcc00-9946-11ea-8167-f8b689e6d027.jpg)
+- Common factors in failures
+  - poor communicatioın
+  - ...
+- DSDM Philosophy
+  -///image
+- Agile Fundamentals
+  -///image
+ 
