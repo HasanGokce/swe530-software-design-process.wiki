@@ -61,4 +61,6 @@
   -///image
 - Agile Fundamentals
   -///image
- 
+- DSDM Approach
+  - In fact, this graphic is not fair, to be able to sell they design some pictures, for example
+  -///image
