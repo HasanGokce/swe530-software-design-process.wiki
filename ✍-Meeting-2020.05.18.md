@@ -20,3 +20,11 @@
   10. Simplicity - the art of maximizing the amount of work not done - is essential
   11. Self-organizing teams
   12. Regular adaptation to changing circumstance
+
+- Why use incremental methods?
+  - There may be a need to demonstrate that an idea is feasible
+  - It may be necessary or even essential, for business purposes, to establish a market position as rapidly as possible
+  - The 'customer' may wish to establish whether a market exists for a product before committing to a large-scale investment.
+  - Incremental design is not closely tied to any design or architectural style.
+  - Facilitate design for change
+  - It provides more degrees of freedom than is usual
