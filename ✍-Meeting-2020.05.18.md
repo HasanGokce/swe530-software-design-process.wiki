@@ -28,3 +28,14 @@
   - Incremental design is not closely tied to any design or architectural style.
   - Facilitate design for change
   - It provides more degrees of freedom than is usual
+
+- **Prototyping**
+  - Evolutionary (no end product, the current state of the system)
+  - Exploratory ()
+  - 
+- Storyboard
+  - Often used
+  - bigger than a use case, more general
+- Sketching
+  - Sketching is important to low-fidelity prototyping
+  - Don't be inhibited about drawing ability. Practice simple symbols.
