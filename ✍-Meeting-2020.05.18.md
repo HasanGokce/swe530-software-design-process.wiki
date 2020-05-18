@@ -73,3 +73,13 @@
     - Musts and Shoulds often deliver 80% of total business benefit
     - MoSCoW priorities drive sequence delivery
     - Target is effort split 60% Must Have, 40% Shoulds and Coulds
+
+- HOMEWORK: PROTOTYPE
+  - no very smart colors, fancy icons
+  - expected functionality
+  - show some static pages
+     - you can use tools even paper
+  - 01:59
+  - I expect you to show me menus, after clicking the menu this page opens
+  - No all text, it can be black and white.
+  - html is okay, but pictures are okay. 
