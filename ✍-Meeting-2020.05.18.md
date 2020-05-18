@@ -58,9 +58,11 @@
   - poor communicatioın
   - ...
 - DSDM Philosophy
-  -///image
+  - ///image
 - Agile Fundamentals
-  -///image
+  - ///image
 - DSDM Approach
   - In fact, this graphic is not fair, to be able to sell they design some pictures, for example
-  -///image
+  - ///image
+- Core DSDM Techniques
+  - ///image
