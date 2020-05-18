@@ -16,3 +16,7 @@
   6. A face-to-face conversation is the best form of communication
   7. Working software is the principal measure
   8. Sustainable development, able to maintain a constant pace
+  9. Continuous attention to technical excellence and good design
+  10. Simplicity - the art of maximizing the amount of work not done - is essential
+  11. Self-organizing teams
+  12. Regular adaptation to changing circumstance
