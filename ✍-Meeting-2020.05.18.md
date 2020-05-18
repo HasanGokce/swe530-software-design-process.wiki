@@ -12,3 +12,7 @@
   2. Welcome changing requirements, even in late development
   3. Working software is delivered frequently (weeks rather than months)
   4. Close, daily cooperation between business people and developers
+  5. Projects are built around motivated individuals
+  6. A face-to-face conversation is the best form of communication
+  7. Working software is the principal measure
+  8. Sustainable development, able to maintain a constant pace
