@@ -39,3 +39,7 @@
 - Sketching
   - Sketching is important to low-fidelity prototyping
   - Don't be inhibited about drawing ability. Practice simple symbols.
+- Card-based prototypes
+  - Index cards (7.5 x 15.5 cm)
+  - Each card represents one screen or part of the screen
+  - Often used in website development
