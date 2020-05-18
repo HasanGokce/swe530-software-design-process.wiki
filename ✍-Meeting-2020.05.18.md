@@ -66,3 +66,10 @@
   - ///image
 - Core DSDM Techniques
   - ///image
+  - MoSCoW rules
+    - Why prioritise?
+      - Not enough time to do everything
+      - Not enough resources to do everyting
+    - Musts and Shoulds often deliver 80% of total business benefit
+    - MoSCoW priorities drive sequence delivery
+    - Target is effort split 60% Must Have, 40% Shoulds and Coulds
