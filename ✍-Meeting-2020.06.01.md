@@ -2,3 +2,5 @@
   - Even if you are not a frontend designer, every people should read.
 - Nudge: Improving Decisions About Health, Wealth, and Happiness
   - Manipulate user behavior
+- Homework
+  - Ders sonunda mockuplardaki alanları class diagramda görebilecek miyim. Tutarlı olması gerek.
