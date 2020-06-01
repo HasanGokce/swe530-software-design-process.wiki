@@ -1,0 +1,4 @@
+- Book: The Design of Everyday Things: Revised and Expanded Edition
+  - Even if you are not a frontend designer, every people should read.
+- Nudge: Improving Decisions About Health, Wealth, and Happiness
+  - Manipulate user behavior
